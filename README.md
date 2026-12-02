@@ -14,6 +14,8 @@ fingerprints to sail past bot detection — with a `pip install`-able Python wra
 
 </div>
 
+> Need a whole browser, not only its fingerprint? [Innocent Fox](https://github.com/Galaxy-GunPowder/innocent-fox) is an open-source, fully scriptable, anti-detect, fingerprint perfect Firefox browser.
+
 ---
 
 Ordinary HTTP libraries — `requests`, `httpx`, plain `curl` — give themselves away the
